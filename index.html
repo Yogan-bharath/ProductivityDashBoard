@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productivity Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <main class="flex">
+        <section class="side-bar flex flex-col">
+            <div class="nav-left-head flex items-center">
+                <div class="logo flex items-center">
+                    <i data-lucide="Zap"></i>
+                </div>
+                <div class="flex flex-col">
+                    <h3>Aura</h3>
+                    <p>Productivity</p>
+                </div>
+            </div>
+            <div class="nav-left-mid flex flex-col">
+                <div class="active dashboard-btn">
+                    <i data-lucide="LayoutGrid" class="icon"></i>
+                    <p>Dashboard</p>
+                </div>
+                <div class="todo-btn">
+                    <i data-lucide="ListChecks" class="icon"></i>
+                    <p>Todo</p>
+                </div>
+                <div class="daily-btn">
+                    <i data-lucide="CalendarClock" class="icon"></i>
+                    <p>Daily Planner</p>
+                </div>
+                <div class="timer-btn">
+                    <i data-lucide="Timer" class="icon"></i>
+                    <p>Pomodoro</p>
+                </div>
+                <div class="goal-btn">
+                    <i data-lucide="Goal" class="icon"></i>
+                    <p>Goals</p>
+                </div>
+                <div class="motivation-btn">
+                    <i data-lucide="Sparkles" class="icon"></i>
+                    <p>Motivation</p>
+                </div>
+                <div class="weather-btn">
+                    <i data-lucide="CloudSunRain" class="icon"></i>
+                    <p>Weather</p>
+                </div>
+            </div>
+        </section>
+        <section class="main-2 flex flex-col">
+            <div class="nav-head flex justify-between items-center">
+                <div class="nav-head-left flex flex-col">
+                    <h3 class="greet">Good Evening</h3>
+                    <div class="flex items-center">
+                        <p class="date">Tuesday, July 14</p>
+                        <p class="time"><span class="hrs">00</span>:<span class="min">00</span>:<span
+                                class="sec">00</span> <span class="am-pm">AM</span></p>
+                    </div>
+                </div>
+                <div class="theme flex justify-center">
+                    <i data-lucide="Moon" class="moon"></i>
+                </div>
+            </div>
+
+            <div class="screens-display">
+                <div class="none common-container todo-display">
+                    <div class="common-head flex items-center">
+                        <button class="back-btn">
+                            <i data-lucide="ArrowLeft" class="ArrowLeft"></i>
+                            <p>Back</p>
+                        </button>
+
+                        <div class="common-head-style flex">
+                            <div class="common-head-logo flex items-center justify-center">
+                                <i data-lucide="SquareCheckBig" class="SquareCheckBig"></i>
+                            </div>
+
+                            <div class="flex flex-col">
+                                <h3>Todo List</h3>
+                                <p>Add, complete and remove your tasks for today</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="todo-list-container flex flex-col">
+                        <form class="todo-form">
+                            <div class="flex flex-col">
+                                <label for="task">Task</label>
+                                <input id="task" type="text" placeholder="Add a new task...">
+                            </div>
+
+                            <div class="flex flex-col">
+                                <label for="priority">Priority</label>
+                                <select name="priority" id="">
+                                    <option value="low">Low</option>
+                                    <option value="medium">Medium</option>
+                                    <option value="high">High</option>
+                                </select>
+                            </div>
+
+                            <button type="submit"><i class="ri-add-fill"></i></button>
+                        </form>
+                        <ul class="list-tasks flex flex-col">
+
+                            <li class="task flex items-center justify-between">
+                                <div class="flex items-center">
+                                    <i class="ri-checkbox-blank-circle-line"></i>
+                                    <p class="tast-name">Movie review</p>
+                                </div>
+
+                                <div class="flex items-center">
+                                    <p class="pri">low</p>
+                                    <i class="ri-pencil-line"></i>
+                                    <i class="ri-delete-bin-7-line"></i>
+                                </div>
+                            </li>
+
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="none common-container daily-planner-display">
+                    <div class="common-head flex items-center">
+                        <button class="back-btn">
+                            <i data-lucide="ArrowLeft" class="ArrowLeft"></i>
+                            <p>Back</p>
+                        </button>
+
+                        <div class="common-head-style flex">
+                            <div class="common-head-logo flex items-center justify-center">
+                                <i class="ri-calendar-line"></i>
+                            </div>
+
+                            <div class="flex flex-col">
+                                <h3>Daily Planner</h3>
+                                <p>Plan out your day hour by hour</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="daily-planner">
+                        <div class="add-plain-input">
+                            <div class="daiy-time">8AM</div>
+                            <input type="text" placeholder="Add plain">
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="none common-container daily-goal-display">
+                    <div class="common-head flex items-center">
+                        <button class="back-btn">
+                            <i data-lucide="ArrowLeft" class="ArrowLeft"></i>
+                            <p>Back</p>
+                        </button>
+
+                        <div class="common-head-style flex">
+                            <div class="common-head-logo flex items-center justify-center">
+                                <i class="ri-focus-2-line"></i>
+                            </div>
+
+                            <div class="flex flex-col">
+                                <h3>Daily Goals</h3>
+                                <p>Track progress on what matters today</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="daily-goal flex flex-col">
+                        <form class="daily-goal-head flex items-center justify-between">
+                            <input type="text" placeholder="Add a new goal">
+                            <button><i class="ri-add-fill"></i></button>
+                        </form>
+                        <div class="goals-container">
+                            <div class="goal-status">
+                                <div>
+                                    <i class="ri-checkbox-blank-circle-line"></i>
+                                    <p>Apply to 10 internships</p>
+                                </div>
+                                <div class="status-bar"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="none common-container motivation-display">
+                    <div class="common-head flex items-center">
+                        <button class="back-btn">
+                            <i data-lucide="ArrowLeft" class="ArrowLeft"></i>
+                            <p>Back</p>
+                        </button>
+
+                        <div class="common-head-style flex">
+                            <div class="common-head-logo flex items-center justify-center">
+                                <i class="ri-double-quotes-r"></i>
+                            </div>
+
+                            <div class="flex flex-col">
+                                <h3>Motivation</h3>
+                                <p>A little push to keep you going</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="motivation flex flex-col">
+                        <div class="double-quote">"</div>
+                        <div class="quort">
+                            <h1 class="quote">Discipline is choosing between what you want now and what you want most.
+                            </h1>
+                            <p class="author">— Abraham Lincoln New Quote</p>
+                        </div>
+                        <button class="change-quote flex items-center"><i class="ri-refresh-line"></i>
+                            <p class="">New Quote</p>
+                        </button>
+                    </div>
+                </div>
+
+
+                <div class="none common-container pomodoro-display">
+                    <div class="common-head flex items-center">
+                        <button class="back-btn">
+                            <i data-lucide="ArrowLeft" class="ArrowLeft"></i>
+                            <p>Back</p>
+                        </button>
+
+                        <div class="common-head-style flex">
+                            <div class="common-head-logo flex items-center justify-center">
+                                <i class="ri-time-line"></i>
+                            </div>
+
+                            <div class="flex flex-col">
+                                <h3>Pomodoro Timer</h3>
+                                <p>Stay focused with timed work sessions</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="Pomodoro flex flex-col">
+
+                        <div class="circle-container">
+                            <svg width="280" height="280">
+                                <circle class="background-circle" cx="140" cy="140" r="120">
+                                </circle>
+                                <circle id="progress-circle" class="progress-circle" cx="140" cy="140" r="120">
+                                </circle>
+                            </svg>
+                            <div class="timer-box">
+                                <h2 id="timer">25:00</h2>
+                                <p id="session">Work Session</p>
+                            </div>
+                        </div>
+
+
+                        <div class="buttons">
+                            <button id="start"><i class="ri-play-line"></i>
+                                <p>Satrt</p>
+                            </button>
+                            <button id="pause" class="timer-active"><i class="ri-pause-mini-line"></i>
+                                <p>Pause</p>
+                            </button>
+                            <button id="reset"><i class="ri-loop-left-fill"></i>
+                                <p>Reset</p>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="main-dash-board main-dash-board-display">
+                    <div class="Dashboard-head">
+                        <div class="dash-head flex items-center justify-between">
+                            <div class="">
+                                <h1 class="greet" id="greet">Good Night</h1>
+                                <p class="tody-focus">
+                                    Today's focus:
+                                    <span class="tody-goal">ship the MERN dashboard polish</span>
+                                </p>
+                            </div>
+                            <div class="big-timer">
+                                <p class="date">Tuesday, July 11</p>
+                                <p id="big-timer" class="time"><span class="hrs">00</span>:<span
+                                        class="min">00</span>:<span class="sec">00</span> <span class="am-pm">AM</span>
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="open-page">
+                        <div class="open-feature">
+                            <i class="ri-layout-grid-fill"></i>
+                            <h3>Open a feature</h3>
+                        </div>
+                        <div class="pages-container">
+                            <div class="page-card">
+                                <div class="flex flex-col top">
+                                    <div class="common-head-logo flex items-center justify-center">
+                                        <i data-lucide="SquareCheckBig" class="SquareCheckBig"></i>
+                                    </div>
+                                    <h3>Todo List</h3>
+
+                                </div>
+
+                                <div class="go-to todo-btn">
+                                    <p>open</p>
+                                    <i class="ri-arrow-right-line"></i>
+                                </div>
+                            </div>
+                            <div class="page-card">
+                                <div class="flex flex-col top">
+                                    <div class="common-head-logo flex items-center justify-center">
+                                        <i class="ri-calendar-line"></i>
+                                    </div>
+                                    <h3>Daily Planner</h3>
+
+                                </div>
+
+                                <div class="go-to daily-btn">
+                                    <p>open</p>
+                                    <i class="ri-arrow-right-line"></i>
+                                </div>
+                            </div>
+                            <div class="page-card">
+                                <div class="flex flex-col top">
+                                    <div class="common-head-logo flex items-center justify-center">
+                                        <i class="ri-time-line"></i>
+                                    </div>
+                                    <h3>Pomodoro</h3>
+
+                                </div>
+
+                                <div class="go-to timer-btn">
+                                    <p>open</p>
+                                    <i class="ri-arrow-right-line"></i>
+                                </div>
+                            </div>
+                            <div class="page-card">
+                                <div class="flex flex-col top">
+                                    <div class="common-head-logo flex items-center justify-center">
+                                        <i class="ri-focus-2-line"></i>
+                                    </div>
+                                    <h3>Goals</h3>
+
+                                </div>
+
+                                <div class="go-to goal-btn">
+                                    <p>open</p>
+                                    <i class="ri-arrow-right-line"></i>
+                                </div>
+                            </div>
+                            <div class="page-card">
+                                <div class="flex flex-col top">
+                                    <div class="common-head-logo flex items-center justify-center"><i
+                                            class="ri-double-quotes-r"></i>
+                                    </div>
+                                    <h3>Motivation</h3>
+
+                                </div>
+
+                                <div class="go-to motivation-btn">
+                                    <p>open</p>
+                                    <i class="ri-arrow-right-line"></i>
+                                </div>
+                            </div>
+                            <div class="page-card">
+                                <div class="flex flex-col top">
+                                    <div class="common-head-logo flex items-center justify-center">
+                                        <i class="ri-haze-line"></i>
+                                    </div>
+                                    <h3>Weather</h3>
+
+                                </div>
+
+                                <div class="go-to weather-btn">
+                                    <p>open</p>
+                                    <i class="ri-arrow-right-line"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="none common-container weather-display">
+                    <div class="common-head flex items-center">
+                        <button class="back-btn">
+                            <i data-lucide="ArrowLeft" class="ArrowLeft"></i>
+                            <p>Back</p>
+                        </button>
+
+                        <div class="common-head-style flex">
+                            <div class="common-head-logo flex items-center justify-center">
+                                <i class="ri-haze-line"></i>
+                            </div>
+
+                            <div class="flex flex-col">
+                                <h3>Weather</h3>
+                            </div>
+                        </div>
+                    </div>
+
+                    <section class="weather-card">
+
+                        <div class="weather-header">
+                            <i data-lucide="sparkles"></i>
+                            <span>ALWAYS ON</span>
+                        </div>
+
+                        <div class="weather-body">
+
+                            <div class="location">
+                                <i data-lucide="map-pin"></i>
+                                <span id="city">Vijayawada, IN</span>
+                            </div>
+
+                            <div class="weather-icon">
+                                <i data-lucide="sun-medium"></i>
+                            </div>
+
+                            <h1 id="temperature">31°</h1>
+
+                            <p id="condition">Partly Cloudy</p>
+
+                        </div>
+
+                        <hr>
+
+                        <div class="weather-info">
+
+                            <div class="info-card">
+
+                                <i data-lucide="droplets"></i>
+
+                                <h3 id="humidity">64%</h3>
+
+                                <span>HUMIDITY</span>
+
+                            </div>
+
+                            <div class="info-card">
+
+                                <i data-lucide="wind"></i>
+
+                                <h3 id="wind">12 km/h</h3>
+
+                                <span>WIND</span>
+
+                            </div>
+
+                            <div class="info-card">
+
+                                <i data-lucide="thermometer"></i>
+
+                                <h3 id="feels-like">34°</h3>
+
+                                <span>FEELS</span>
+
+                            </div>
+
+                        </div>
+
+                    </section>
+                </div>
+            </div>
+
+        </section>
+    </main>
+    <!-- <section class="todo-list">
+
+
+        <div class="Todo-head">
+            <div class="todo-h-left">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-move-left-icon lucide-move-left"><path d="M6 8L2 12L6 16"/><path d="M2 12H22"/></svg>
+            <p>Back</p>
+            </div>
+            <div class="todo-h-right">
+                <div class="todo-logo">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-square-check-big-icon lucide-square-check-big"><path d="M21 10.656V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h12.344"/><path d="m9 11 3 3L22 4"/></svg>
+                </div>
+                <div>
+                    <h3>Todo List</h3>
+                    <p>Add, complete and remove your tasks for today</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="todo-tasks-disply">
+
+        </div>
+    </section> -->
+
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+    <script src="./script.js"></script>
+</body>
+
+</html>
